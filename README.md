@@ -1,35 +1,15 @@
-# pymongo-api
+# Как запустить
 
-## Как запустить
+## Шаги для инициализации шардирования, репликации в MongoDB и кэширования в Redis:
 
-Запускаем mongodb и приложение
+Указаны в shell-скрипте [sharding-repl-cache-init.sh](scripts/sharding-repl-cache-init.sh)
 
-```shell
-docker compose up -d
-```
+1) Перейти в папку [sharding-repl-cache](sharding-repl-cache)
+````shell
+cd .\sharding-repl-cache\
+````
 
-Заполняем mongodb данными
-
-```shell
-./scripts/mongo-init.sh
-```
-
-## Как проверить
-
-### Если вы запускаете проект на локальной машине
-
-Откройте в браузере http://localhost:8080
-
-### Если вы запускаете проект на предоставленной виртуальной машине
-
-Узнать белый ip виртуальной машины
-
-```shell
-curl --silent http://ifconfig.me
-```
-
-Откройте в браузере http://<ip виртуальной машины>:8080
-
-## Доступные эндпоинты
-
-Список доступных эндпоинтов, swagger http://<ip виртуальной машины>:8080/docs
+2) выполнить в bash скрипт [sharding-repl-cache-init.sh](sharding-repl-cache/scripts/sharding-repl-cache-init.sh)
+````shell
+./scripts/sharding-repl-cache-init.sh
+````
